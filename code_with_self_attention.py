@@ -1,6 +1,7 @@
 with open("llm_from_scratch/input.txt", 'r' , encoding="utf-8") as f:
     text = f.read()
 
+test_variable = "Testing"
 #simple tokenising with indexes obtained from sorting the individual characters in the corpus
 print(len(text))
 chars= sorted(list(set(text)))
