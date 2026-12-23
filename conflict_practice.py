@@ -1,3 +1,5 @@
-message = "Hello from feature-2 branch"
+message1 = "Hello from feature-2 branch"
+message2 = "Hello from feature-1 branch"
 
-print(message)
+print(message1)
+print(message2)
